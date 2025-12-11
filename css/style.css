@@ -1,0 +1,310 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap");
+ /* display work for position of child element layout, position work for parent element layout  */
+:root{
+    /* Color */
+    --title-color:#ffffff ;
+    --text-color:#999999;
+    --text-sec-color:#6b90cb;
+    --body-color:#86d9ea;
+
+    /* Font Weight */
+    --font-regular:400;
+    --font-semi-bold:600;
+    --font-bold:700;
+
+}
+/* .box:first-child{
+    background-color: blue;
+} */
+
+/* first child , last child, :nth-child(1,2,3), odd, even  */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: var(--body-color);
+    font-family: "Montserrat", sans-serif;
+}
+ul{
+    list-style-type: none;  /* ul list style, and a text decoration to remove the dot and underline */
+}
+a{
+    text-decoration: none;
+}
+.header{
+    position:fixed ;
+    /* top: 30%;   */  /* push 30 % from the top */
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--title-color);
+    padding: 0 1.15rem;
+    box-sizing: border-box;  /* boxsizing border box is work for not extra size in padding */
+
+}
+.nav{
+    width: 100%;
+    height: 3.5rem;
+    display: flex;
+    align-items: center;     /* work in vertical center */  /* work in horizontal center is justify-content: ; */
+    justify-content: space-between;  /* space between equally space for elements */      /* space around have both left and right space equally */
+
+}
+.nav_logo{
+    color: var(--text-color);
+    font-weight: var(--font-semi-bold);
+    letter-spacing: 3px;
+    transition: 0.3s;
+}
+
+.nav_link{
+    color: var(--text-color);
+    font-weight: var(--font-semi-bold);
+}
+.nav_link:hover{
+    color: var(--text-sec-color);
+}
+.nav_menu{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.nav_list{
+    display: flex;
+    gap: 40px;
+    letter-spacing: 3px;     /* letter spacing is work for space between letters */
+
+}
+.nav_social{
+    display: flex;
+    gap: 20px;
+}
+.nav_social_link{
+    color: var(--text-color);
+    font-size: 1.3rem;
+}
+.nav_close{
+    color: var(--text-color);
+    font-weight: var(--font-semi-bold);
+    font: size 1.3em; 
+}
+.nav_toggle{
+    color: var(--text-color);
+    
+    font: size 1.3em; 
+    display: none;
+}
+
+
+/* Banner Section */
+.banner{
+    width: 100%;
+    height: 80vh;
+    margin-top: 100px;
+    padding: 20px;
+    display: flex;
+
+
+}
+
+.banner_text{
+    color: var(--text-color);
+    width: 50%;
+    padding: 40px;
+    text-align: center;
+    line-height: 30px;
+    font-weight: var(--font-semi-bold);
+
+
+}
+
+.swiper{
+    width: 30%;
+    
+
+}
+.swiper .swiper-slide img{
+    width: 100% ;
+    object-fit: cover;
+
+}
+
+
+
+
+
+/* feature page */
+.product_section{
+    width: 100%;
+    margin-top: 100px;
+}
+.product_container{
+    max-width: 1250px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 10px;
+    margin: auto;
+    margin-left: 30px;
+}
+.card{
+    width: 100%;
+    padding: 5px;
+    border-radius: 3px;
+    box-shadow: 2px 2px 10px var(--text-color);
+}
+.card .card_image{
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+.card .state{
+    background-color: green;
+    color: var(--title-color);
+    font-weight: var(--font-semi-bold);
+    padding: 5px;
+    border-radius: 5px;
+    position: absolute ;
+    top: 5px;
+    right: 5px;
+}
+
+.card_image img{
+    width: 100%;
+    transition: .3s;
+
+    
+}
+.card_image img:hover{
+    transform: scale(1.3);
+    
+
+}
+.card .card_body{
+    padding: 1.3rem;
+    color: var(--text-sec-color);
+    text-align: center;
+}
+
+
+
+.card .card_footer{
+    width: 100%;
+    padding: 10px 0;
+    text-align: center;
+    background-color: yellowgreen;
+    cursor: pointer;
+}
+.card_footer .btn{
+    color: var(--title-color);
+    font-weight: var(--font-semi-bold);
+    font-size: 1.2rem;
+}
+
+
+
+
+
+
+/* =====content section ====== */
+
+.content_section{
+    width: 100%;}
+    form{
+        max-width: 600px;
+        margin: 100px auto;
+        outline: var(--title-color) 2px solid;
+        border-radius: 10px;
+        padding: 1rem 0.5rem 1rem;
+    }
+    .form_section{
+        display: grid;
+        color: var(--text-color);
+        font-weight: var(--font-semi-bold);
+        
+        
+    }
+    .form_section:nth-child(1){
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .form_section:nth-child(2){
+        grid-template-columns: repeat(3, 1fr);
+    }
+.form_section input,
+.form_section textarea,
+.form_section button{
+   width: 100%;
+   padding: 7px;
+    margin: 5px 0 5px;
+    border-radius: 10px;
+   
+}
+.form_section textarea{
+    height: 50px;
+    resize: none    ;
+   
+}
+.form_section input:focus,
+.form_section textarea:focus{
+    outline:2px solid red;
+}
+.form_section button{
+    background-color: var(--text-sec-color);
+   font-weight: var(--font-semi-bold-bold);
+    
+    cursor: pointer;
+
+}
+
+@media(max-width:900px){
+
+    .nav_menu{
+       width: 100%;
+       display: flex;
+       flex-direction: column;
+       position: fixed;
+       top: -100%; ;
+       background-color: var(--body-color);
+         left: 0;
+         transition: 1s;
+    }
+
+    .nav_list{
+        display: flex  ;
+        flex-direction: column;
+        text-align: center;
+    }
+    .nav_toggle{
+        display: block;
+        cursor: pointer;
+    }
+
+.nav_close{
+    display: block;
+    position:absolute;
+    top: 10px;
+    right: 30px;
+    cursor: pointer;
+
+
+}
+.show_menu{
+    top: 0;
+}
+ .banner{
+        flex-direction: column;
+        height: auto;
+        align-items: center;
+
+    }
+
+    .banner_text{
+        width: 90%;
+    }
+
+    .swiper{
+        width: 60%;
+    }
+
+}
